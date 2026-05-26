@@ -1,0 +1,8 @@
+numpy
+pandas
+joblib
+tensorflow
+scikit-learn
+gunicorn
+flask
+flask-cors
