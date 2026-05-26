@@ -203,7 +203,7 @@ def predict_batch():
 
     if len(events) < SEQ_LEN:
         return jsonify({
-            "error": f"Need at least {SEQ_LEN} events",
+            "error": f" You Need at least {SEQ_LEN} events",
             "got": len(events)
         }), 400
 
